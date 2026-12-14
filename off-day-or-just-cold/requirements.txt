@@ -1,4 +1,0 @@
-pandas>=2.0
-matplotlib>=3.7
-apyori==1.1.2
-jupyter
